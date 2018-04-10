@@ -21,6 +21,6 @@ We will follow the steps described in Django's official website here: https://do
 ## Setting the workspace
 To build a website we need tooooooools:
 - python 2. or 3., a simple solution is to install the Anaconda distribution. It will install python plus a bunch of packages and tools to code in python
-- a virtual environment to test your website before broadcasting it on the web. Examples of virtual environement
+- a virtual environment to test your website before broadcasting it on the web. Examples of virtual environement virtual environement wrapper
 
 
