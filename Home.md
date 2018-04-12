@@ -24,3 +24,7 @@ To build a website we need tooooooools:
 - a virtual environment to test your website before broadcasting it on the web. Examples of virtual environement virtual environement wrapper
 
 
+# GeoDjango!
+https://docs.djangoproject.com/fr/2.0/ref/contrib/gis/
+
+
